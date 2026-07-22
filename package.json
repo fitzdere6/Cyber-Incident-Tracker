@@ -3,10 +3,12 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
- "scripts": {
+"scripts": {
   "start": "node src/server.js",
-  "test": "jest --runInBand"
-  },
+  "install": "npm ci --ignore-scripts",
+  "test": "jest --runInBand",
+  "test:coverage": "jest --coverage --runInBand"
+},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/byui-itm350-a2s26/derek-fitzgerald-final.git"
