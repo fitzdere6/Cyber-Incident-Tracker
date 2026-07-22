@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber Incident Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">Security Operations Dashboard</p>
+      <h1>Cyber Incident Tracker</h1>
+      <p>Record, review, and resolve cybersecurity incidents.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Report an Incident</h2>
+
+      <form id="incident-form">
+        <label for="title">Incident title</label>
+        <input
+          id="title"
+          name="title"
+          type="text"
+          placeholder="Example: Malware detected on workstation"
+          required
+        >
+
+        <label for="description">Description</label>
+        <textarea
+          id="description"
+          name="description"
+          placeholder="Describe what happened..."
+          required
+        ></textarea>
+
+        <label for="severity">Severity</label>
+        <select id="severity" name="severity" required>
+          <option value="">Select severity</option>
+          <option value="Low">Low</option>
+          <option value="Medium">Medium</option>
+          <option value="High">High</option>
+          <option value="Critical">Critical</option>
+        </select>
+
+        <button type="submit">Create Incident</button>
+      </form>
+
+      <p id="message" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <h2>Current Incidents</h2>
+        <button id="refresh-button" type="button">Refresh</button>
+      </div>
+
+      <div id="incident-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

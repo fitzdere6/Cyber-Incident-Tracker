@@ -1,0 +1,27 @@
+{
+  "name": "derek-fitzgerald-final",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+ "scripts": {
+  "start": "node src/server.js",
+  "test": "jest --runInBand"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/byui-itm350-a2s26/derek-fitzgerald-final.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/byui-itm350-a2s26/derek-fitzgerald-final/issues"
+  },
+  "homepage": "https://github.com/byui-itm350-a2s26/derek-fitzgerald-final#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "jest": "^30.4.2",
+    "supertest": "^7.2.2"
+  }
+}
